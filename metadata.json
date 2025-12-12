@@ -1,0 +1,5 @@
+{
+  "name": "Glacier Gravity Model",
+  "description": "Interactive Bouguer plate approximation tool for modeling glacier mass loss and gravity changes, featuring a Python script generator and AI explanations.",
+  "requestFramePermissions": []
+}
